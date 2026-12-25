@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+training_log.txt
+
+# Dataset is large - download it with the instructions in README.md
+dataset/PlantVillage/
+dataset/splits.csv

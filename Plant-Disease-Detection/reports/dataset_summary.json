@@ -1,0 +1,44 @@
+{
+  "source": "C:\\Users\\ashka\\Downloads\\ibm project\\plantvillage dataset\\color",
+  "num_classes": 14,
+  "class_names": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust",
+    "Apple___healthy",
+    "Blueberry___healthy",
+    "Cherry_(including_sour)___Powdery_mildew",
+    "Cherry_(including_sour)___healthy",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)"
+  ],
+  "valid_images": 13483,
+  "corrupted_images_excluded": [],
+  "split_counts": {
+    "train": 9438,
+    "val": 2022,
+    "test": 2023
+  },
+  "images_per_class": {
+    "Apple___Apple_scab": 630,
+    "Apple___Black_rot": 621,
+    "Apple___Cedar_apple_rust": 275,
+    "Apple___healthy": 1645,
+    "Blueberry___healthy": 1502,
+    "Cherry_(including_sour)___Powdery_mildew": 1052,
+    "Cherry_(including_sour)___healthy": 854,
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 513,
+    "Corn_(maize)___Common_rust_": 1192,
+    "Corn_(maize)___Northern_Leaf_Blight": 985,
+    "Corn_(maize)___healthy": 1162,
+    "Grape___Black_rot": 1180,
+    "Grape___Esca_(Black_Measles)": 1383,
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 489
+  },
+  "random_seed": 42
+}
